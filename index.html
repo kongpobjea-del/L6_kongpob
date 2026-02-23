@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Football Jersey Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>ยินดีต้อนรับสู่ร้านเสื้อบอล</h1>
+        <p>รวมเสื้อฟุตบอลแท้ คุณภาพพรีเมียม สำหรับแฟนบอลตัวจริง</p>
+        <a href="#" class="btn">เลือกซื้อเลย</a>
+    </div>
+</section>
+
+<!-- ===== Section 2 ===== -->
+<section class="section2">
+    <h2>เสื้อบอลยอดนิยม</h2>
+    <p>
+        คัดสรรเสื้อฟุตบอลจากสโมสรชั้นนำทั่วโลก 
+        เนื้อผ้าระบายอากาศดี ใส่สบาย ดีไซน์สวยงาม
+        เหมาะสำหรับทั้งใส่เชียร์และสะสม
+    </p>
+</section>
+
+<!-- ===== Gallery ===== -->
+<section class="gallery">
+    <img src="Image/11.png" alt="11">
+    <img src="Image/12.png" alt="12">
+    <img src="Image/13.png" alt="13">
+    <img src="Image/14.png" alt="14">
+    <img src="Image/15.png" alt="15">
+    <img src="Image/16.png" alt="16">
+    <img src="Image/17.png" alt="17">
+    <img src="Image/18.png" alt="18">
+</section>
+
+<!-- ===== Cards ===== -->
+<h2 class="section-title">สินค้าแนะนำ</h2>
+
+<section class="cards">
+    <div class="card">
+        <img src="Image/เป็ด.png" alt="เสื้อทีมเหย้า">
+        <h3>เสื้อทีมเหย้า</h3>
+        <p>ดีไซน์ล่าสุดจากฤดูกาลใหม่ ใส่สบายทุกแมตช์</p>
+    </div>
+
+    <div class="card">
+        <img src="Image/ผี.png" alt="เสื้อทีมเยือน">
+        <h3>เสื้อทีมเยือน</h3>
+        <p>สไตล์โดดเด่น ไม่ซ้ำใคร สำหรับแฟนบอลตัวจริง</p>
+    </div>
+
+    <div class="card">
+        <img src="Image/kak.png" alt="เสื้อรุ่นพิเศษ">
+        <h3>เสื้อรุ่นพิเศษ</h3>
+        <p>Limited Edition สำหรับนักสะสม</p>
+    </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<div class="cta">
+    <button>สั่งซื้อเลย</button>
+</div>
+
+<!-- ===== Footer ===== -->
+<footer>
+    © 2026 Football Jersey Shop | โปรดติดต่อสอบถาม นาย ก้องภพ เจียมสุวรรณกุล 68079396
+</footer>
+
+<!-- ===== Back To Top ===== -->
+<button id="backToTop">↑</button>
+
+<!-- ===== Dark Mode Toggle (ย้ายไปมุมบนขวา) ===== -->
+<button id="darkModeToggle" style="
+    position:fixed;
+    top:20px;
+    right:20px;
+    padding:10px 20px;
+    border:none;
+    border-radius:30px;
+    background:#111827;
+    color:white;
+    cursor:pointer;
+    font-weight:600;
+    z-index:1000;
+">
+    🌙 Dark Mode
+</button>
+
+<script>
+    const backToTop = document.getElementById("backToTop");
+    const darkToggle = document.getElementById("darkModeToggle");
+
+    window.addEventListener("scroll", function () {
+        if (window.scrollY > 300) {
+            backToTop.style.display = "block";
+        } else {
+            backToTop.style.display = "none";
+        }
+    });
+
+    backToTop.addEventListener("click", function () {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+
+    darkToggle.addEventListener("click", function () {
+        document.body.classList.toggle("dark-mode");
+
+        if (document.body.classList.contains("dark-mode")) {
+            darkToggle.innerHTML = "☀️ Light Mode";
+        } else {
+            darkToggle.innerHTML = "🌙 Dark Mode";
+        }
+    });
+</script>
+
+</body>
+</html>

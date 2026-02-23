@@ -1,0 +1,265 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;600;700&display=swap');
+
+/* ===== Reset ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'IBM Plex Sans Thai', sans-serif;
+}
+
+html, body{
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* ===== Hero ===== */
+.hero{
+    height:450px;
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("Image/11.png"); /* เปลี่ยนได้ตามต้องการ */
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:15px;
+    letter-spacing:2px;
+}
+
+.hero p{
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    background:#e10600;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+    font-weight:600;
+}
+
+.btn:hover{
+    background:#b80000;
+    transform:scale(1.08);
+}
+
+/* ===== Section 2 ===== */
+.section2{
+    width:90%;
+    max-width:900px;
+    margin:60px auto;
+    text-align:center;
+}
+
+.section2 h2{
+    font-size:32px;
+    margin-bottom:15px;
+    color:#111827;
+}
+
+.section2 p{
+    max-width:700px;
+    margin:auto;
+    color:#555;
+}
+
+/* ===== Gallery ===== */
+.gallery{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.gallery img{
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:0.4s;
+}
+
+.gallery img:hover{
+    transform:scale(1.08);
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* ===== Section Title ===== */
+.section-title{
+    text-align:center;
+    margin:50px 0 30px;
+    font-size:30px;
+    color:#111827;
+}
+
+/* ===== Cards ===== */
+.cards{
+    width:90%;
+    max-width:1200px;
+    margin:0 auto 60px auto;
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    text-align:center;
+    transition:0.3s;
+    border-top:5px solid #e10600;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+    border-radius:12px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:14px;
+    color:#555;
+}
+
+/* ===== CTA ===== */
+.cta{
+    text-align:center;
+    margin:60px 0;
+}
+
+.cta button{
+    padding:15px 35px;
+    background:#111827;
+    color:white;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+    font-weight:600;
+}
+
+.cta button:hover{
+    background:#e10600;
+    transform:scale(1.08);
+}
+
+/* ===== Footer ===== */
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* ===== Back To Top ===== */
+#backToTop{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#e10600;
+    color:white;
+    border:none;
+    padding:14px 18px;
+    border-radius:50%;
+    font-size:18px;
+    cursor:pointer;
+    display:none;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+#backToTop:hover{
+    background:#b80000;
+    transform:scale(1.1);
+}
+
+/* ===== Dark Mode Toggle (Top Right) ===== */
+#darkModeToggle{
+    transition:0.3s;
+}
+
+#darkModeToggle:hover{
+    background:#e10600 !important;
+}
+
+/* ===== Dark Mode ===== */
+.dark-mode{
+    background:#0b0f19;
+    color:white;
+}
+
+.dark-mode .section2 h2,
+.dark-mode .section-title{
+    color:white;
+}
+
+.dark-mode .section2 p,
+.dark-mode .card p{
+    color:#ddd;
+}
+
+.dark-mode .card{
+    background:#111827;
+}
+
+.dark-mode footer{
+    background:#000;
+}
+
+/* ===== Responsive ===== */
+@media(max-width:1024px){
+    .gallery{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+    .hero{
+        height:300px;
+        padding:20px;
+    }
+
+    .hero h1{
+        font-size:28px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+}
